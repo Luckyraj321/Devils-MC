@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "Devils Mc On Top",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "DEVILSMCS1.aternos.me",
+    "port": 15525,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to DarkZyroxYt!",
-        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+        "Subscribe to DEMON_BOOS!",
+        "Join Devils MC dc server https://discord.gg/Tbf9EQ2dZ"
       ]
     },
     "chat-log": true,
